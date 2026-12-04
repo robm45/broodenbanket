@@ -20,8 +20,8 @@ from config.ckeditor_config import CKEDITOR_5_CONFIGS
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-if os.environ.get('MOD_WSGI') != 'true':
-     load_dotenv('/etc/django/broodenbanket.env')
+#if os.environ.get('MOD_WSGI') != 'true':
+load_dotenv('/etc/django/broodenbanket.env')
  
 # --------------------
 # Basis instellingen
